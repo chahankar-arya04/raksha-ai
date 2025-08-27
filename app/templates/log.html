@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RAKSH AI - Threat Log</title>
+    <style>
+        body { font-family: Arial; background: #f9f9f9; padding: 20px; }
+        ul { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 5px #aaa; }
+        li { margin: 10px 0; }
+    </style>
+</head>
+<body>
+    <h2>📜 Threat Log</h2>
+    <ul>
+        {% for line in logs %}
+            <li>{{ line }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">⬅️ Back to Dashboard</a>
+</body>
+</html>

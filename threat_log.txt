@@ -1,0 +1,3 @@
+[09:45 AM] Camera used by WhatsApp
+[10:15 AM] Mic accessed by Telegram
+[11:20 AM] GPS accessed by Google Maps
